@@ -42,7 +42,7 @@ CREATE TABLE Beneficiario (
 );
 GO
 
--- Listar Beneficiarios
+-- SP Listar Beneficiarios
 CREATE PROCEDURE sp_ListarBeneficiarios
 AS
 BEGIN
@@ -61,7 +61,7 @@ BEGIN
 END;
 GO
 
--- Insertar Beneficiario
+-- SP Insertar Beneficiario
 CREATE PROCEDURE sp_InsertarBeneficiario
     @Nombres VARCHAR(100),
     @Apellidos VARCHAR(100),
@@ -76,7 +76,7 @@ BEGIN
 END
 GO
 
--- Actualizar Beneficiario
+-- SP Actualizar Beneficiario
 CREATE PROCEDURE sp_ActualizarBeneficiario
     @Id INT,
     @Nombres VARCHAR(100),
@@ -98,7 +98,7 @@ BEGIN
 END
 GO
 
--- Eliminar Beneficiario
+-- SP Eliminar Beneficiario
 CREATE PROCEDURE sp_EliminarBeneficiario
     @Id INT
 AS

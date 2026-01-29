@@ -28,6 +28,18 @@ API REST desarrollada con ASP.NET Core para la gestión de beneficiarios.
  - Ejecutar `dotnet restore` para instalar dependencias.
  - Ejecutar `dotnet run` para levantar el servidor.
 
- 3. La API se ejecutará en:
+3. La API se ejecutará en:
 
  - http://localhost:5096/swagger/index.html
+
+ ## 2 - Base de Datos
+
+1. Crear la base de datos ejecutando el script:
+
+  Ejecutar `Database/ScriptsDB.sql` en SQL Server.
+
+2. Esto crea:
+
+  - Tablas: DocumentoIdentidad, Beneficiario
+  - Stored Procedures: CRUD completos
+  - Datos de ejemplo
